@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="jp">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+     <!-- GoogleFontsの読み込み -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Noto+Sans+JP:wght@100..900&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    <!-- ==================================ヘッダー==============================　-->
+    <header>
+        <h1>
+            <a href="index.html" class="logo">
+                <img src="img/ロゴ.jpg" alt="野菜一番のロゴ">
+            </a>
+        </h1>
+        <nav>
+            <ul>
+                <li><a href="index.html#about">当店について</a></li>
+                <li><a href="index.html#item">商品</a></li>
+                <li><a href="index.html#shop">店舗情報</a></li>
+                <li><a href="index.html#contact">お問い合わせ</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ヒーローセクション　-->
+    <section class="hero">
+        <h2>野菜で彩りのある食卓に</h2>
+        <p>全国各地のおいしい野菜や旬の野菜がある</p>
+        <a href="#about">
+            <img src="img/down.png" alt="下へスクロール">
+        </a>
+    </section>
+
+    <!-- =================================メイン================================= -->
+    <main>
+        <section class="main-section about" id="about">
+            <div class="container">
+                <div class="heading-group">
+                    <h2>
+                        当店について
+                    </h2>
+                </div>
+                <div class="layout">
+                    <div class="image">
+                        <img src="img/hero-section.jpg" alt="当店の写真">
+                    </div>
+                    <div class="text">
+                        <img src="img/ロゴ.jpg" alt="野菜一番のロゴ">
+                        <h3>様々な野菜がある八百屋</h3>
+                        <p>「野菜一番」は2025年に東京で創業した八百屋です。</p>
+                        <p>全国各地の様々な野菜や旬の野菜を置いています。</p>
+                        <p>どれも安くてとてもおいしいです。ぜひ「野菜一番」で野菜を買ってみてください。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="main-section item" id="item">
+            <div class="container">
+                <div class="heading-group">
+                    <h2>商品</h2>
+                </div>
+                <ul class="item-list">
+                    <li>
+                        <div class="item-card">
+                            <img src="img/きゅうり.jpg" alt="きゅうり">
+                            <p class="name">きゅうり</p>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="item-card">
+                            <img src="img/じゃがいも.jpg" alt="じゃがいも">
+                            <p class="name">じゃがいも</p>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="item-card">
+                            <img src="img/たまねぎ.jpg" alt="たまねぎ">
+                            <p class="name">たまねぎ</p>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="item-card">
+                            <img src="img/トマト.jpg" alt="トマト">
+                            <p class="name">トマト</p>
+                        </div>
+                    </li>
+                </ul>
+                <a href="item.html" class="button">商品一覧へ</a>
+            </div>
+        </section>
+
+        <section class="main-section shop" id="shop">
+            <div class="container">
+                <div class="layout">
+                    <div class="text">
+                        <div class="heading-group">
+                            <h2>店舗情報</h2>
+                        </div>
+                        <h3>野菜一番</h3>
+                        <dl>
+                            <dt>住所</dt>
+                            <dd>〒123-0001 東京都渋谷区渋谷1-2-3</dd>
+                            <dt>営業時間</dt>
+                            <dd>8:00-20:00</dd>
+                            <dt>定休日</dt>
+                            <dd>毎週火</dd>
+                            <dt>電話番号</dt>
+                            <dd>03-8765-4321</dd>
+                        </dl>
+                    </div>
+                    <div class="map">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d12963.348242686374!2d139.76160091926488!3d35.68101384977679!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188bfbd89f700b%3A0x277c49ba34ed38!2z5p2x5Lqs6aeF!5e0!3m2!1sja!2sjp!4v1749438069453!5m2!1sja!2sjp" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="main-section contact" id="contact">
+            <div class="container">
+                <div class="heading-group">
+                    <h2>お問い合わせ</h2>
+                </div>
+                <p>ご不明な点等あれば、お気軽にお問い合わせください</p>
+                <div class="layout">
+                    <div class="tel">
+                        <p class="label">お電話でお問い合わせ</p>
+                        <a href="tel:0387654321" class="number">
+                            <img src="img/phone_icon_deepred.svg" alt="電話アイコン">
+                            03-8765-4321
+                        </a>
+                        <p class="hour">開店時間: 8:00~20:00（火曜定休日）</p>
+                    </div>
+                    <div class="form">
+                        <p class="label">フォームでお問い合わせ</p>
+                        <a href="contact.html" class="button">お問い合わせフォームへ</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+<!-- =================================フッター===============================  -->
+    <footer>
+        <a href="index.html" class="logo">
+            <img src="img/ロゴ.jpg" alt="野菜一番のロゴ">
+        </a>
+        <nav>
+            <ul>
+                <li>
+                    <a href="index.html#about">当店について</a>
+                </li>
+                <li>
+                    <a href="index.html#menu">商品</a>
+                </li>
+                <li>
+                    <a href="index.html#shop">店舗情報</a>
+                </li>
+                <li>
+                    <a href="index.html#contact">お問い合わせ</a>
+                </li>
+            </ul>
+        </nav>
+        <p class="copyright">&copy; 2025 野菜一番</p>
+    </footer>
+</body>
+</html>
